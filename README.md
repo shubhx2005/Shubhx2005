@@ -25,11 +25,11 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=highcontrast" width="48%" alt="Streak" />
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&bg_color=000000&title_color=00E5FF&text_color=E6EDF3&icon_color=00E5FF" width="48%" alt="Stats" />
+<img src="https://streak-stats.demolab.com?user=Shubhx2005&theme=highcontrast" width="48%" alt="Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&bg_color=000000&title_color=00E5FF&text_color=E6EDF3&icon_color=00E5FF" width="48%" alt="Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&bg_color=000000&title_color=00E5FF&text_color=E6EDF3" width="40%" alt="Languages" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=react-dark" width="56%" alt="Activity" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&bg_color=000000&title_color=00E5FF&text_color=E6EDF3" width="40%" alt="Languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhx2005&theme=react-dark" width="56%" alt="Activity" />
 
 </div>
 
