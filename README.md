@@ -1,14 +1,13 @@
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=SHUBHAM%20JHARIYA&fontSize=48&color=0:001A40,50:0066FF,100:00F5FF&stroke=00F5FF&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=FINANCE%20%7C%20DATA%20%7C%20TECHNOLOGY&descSize=16&descAlignY=70" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&duration=2000&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=SYSTEM+INITIALIZED...;WELCOME+TO+MY+DIGITAL+WORLD;MBA+FINANCE+%7C+BBA+GRADUATE;ASPIRING+FINANCIAL+ANALYST;DATA+%7C+INSIGHTS+%7C+INNOVATION" /><br/>"[ SYSTEM STATUS: ONLINE ]"   " [ MODE: ULTRA NEON ]"
 
-<div align="center"><!-- ⚡ ELECTRIC BLUE SCI-FI BANNER --><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,25:001B55,55:0055FF,100:00F5FF&height=260&section=header&text=SHUBHAM%20JHARIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECHNOLOGY&descSize=16&descAlignY=65&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2000&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=SYSTEM+INITIALIZED...;WELCOME+TO+MY+DIGITAL+WORLD;MBA+FINANCE+STUDENT;ASPIRING+FINANCIAL+ANALYST;LEARN+%7C+ANALYZE+%7C+INNOVATE" />⚡ LEARN • ANALYZE • INNOVATE • GROW
+⚡ LEARN • ANALYZE • INNOVATE • GROW
 
 ""GitHub" (https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/Shubhx2005)
-""Profile" (https://img.shields.io/badge/PROFILE-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://github.com/Shubhx2005)
-
-"[ SYSTEM STATUS: ONLINE ]"   " [ MODE: ULTRA NEON ]"
+""Profile" (https://img.shields.io/badge/DIGITAL_PROFILE-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://github.com/Shubhx2005)
 
 </div>---
 
-◈ 01 — DIGITAL IDENTITY
+◈ 01 — IDENTITY / ABOUT ME
 
 ╔══════════════════════════════════════╗
 ║          DIGITAL IDENTITY            ║
@@ -23,16 +22,21 @@
 
 I am a BBA graduate currently pursuing an MBA in Finance at Global College.
 
-I am passionate about Financial Analysis, Business Intelligence and Data Analytics. My goal is to combine financial knowledge with modern digital tools to support smarter business decisions.
+I am passionate about Financial Analysis, Business Intelligence and Data Analytics. I enjoy exploring digital tools and transforming business knowledge into meaningful insights.
+
+My Mission: To combine Finance, Technology and Analytical Thinking to support smarter business decisions.
 
 ---
 
-◈ 02 — TECH STACK
+◈ 02 — TECHNICAL SKILL MATRIX
 
-<div align="center">"Excel" (https://img.shields.io/badge/EXCEL-00A86B?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-"PowerPoint" (https://img.shields.io/badge/POWERPOINT-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+<div align="center">💻 DIGITAL TOOLS
+
+<img src="https://skillicons.dev/icons?i=github&theme=dark" />"Excel" (https://img.shields.io/badge/MICROSOFT_EXCEL-00D084?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+"PowerPoint" (https://img.shields.io/badge/POWERPOINT-FF7043?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 "Power BI" (https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-"GitHub" (https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)
+
+📊 BUSINESS & FINANCE
 
 "Financial Management" (https://img.shields.io/badge/FINANCIAL_MANAGEMENT-0066FF?style=for-the-badge)
 "Business Management" (https://img.shields.io/badge/BUSINESS_MANAGEMENT-00BFFF?style=for-the-badge)
@@ -42,7 +46,7 @@ I am passionate about Financial Analysis, Business Intelligence and Data Analyti
 
 ◈ 03 — LEARNING PROTOCOL
 
-SKILL| STATUS
+TECHNOLOGY| STATUS
 Advanced Excel| Learning
 Financial Modelling| Learning
 Power BI| Learning
@@ -69,6 +73,8 @@ Corporate Finance| Learning
 
 ◈ 05 — PROJECT DEVELOPMENT ZONE
 
+UPCOMING DIGITAL PROJECTS
+
 - ⚡ Excel-Based Financial Dashboard
 - 📊 Business Performance Analysis
 - 💹 Financial Modelling Projects
@@ -87,8 +93,12 @@ Corporate Finance| Learning
 
 GITHUB: Shubhx2005
 
-THINK DIFFERENTLY. ANALYZE DEEPLY. BUILD SMARTER.
+</div>---
+
+<div align="center">⚡ SYSTEM MESSAGE
+
+"THINK DIFFERENTLY. ANALYZE DEEPLY. BUILD SMARTER."
 
 Turning Business Knowledge into Digital Skills.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:001A40&height=130&section=footer" width="100%"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:001A40&height=120&seûction=footer" width="100%"/></div>
