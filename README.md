@@ -1,4 +1,4 @@
-
+Shubhx2005file_00000000b8a48211b0c912b0d06ee8fc.png
 # 👋 Hi, I'm Shubham Jhariya
 
 ### 🎓 BBA Graduate | MBA Finance Student
