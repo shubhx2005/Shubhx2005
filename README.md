@@ -1,70 +1,32 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:003B70,100:00E5FF&height=220&section=header&text=SHUBHX2005&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECH&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=35&duration=1800&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=75&lines=HI+THERE!+%F0%9F%91%8B;WELCOME+TO+MY+DIGITAL+ZONE;SYSTEM+ONLINE...;LET'S+BUILD+THE+FUTURE!" />⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:003B70,75:7B2CFF,100:FF00C8&height=220&section=header&text=SHUBHX2005&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECH&descSize=18&descAlignY=65&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=38&duration=1600&pause=600&color=00E5FF&center=true&vCenter=true&width=750&height=85&lines=HI+THERE!+%F0%9F%91%8B;WELCOME+TO+MY+DIGITAL+WORLD;SYSTEM+ONLINE...;LET'S+BUILD+THE+FUTURE!" /><img src="https://img.shields.io/badge/⚡_LEARN-00E5FF?style=for-the-badge&labelColor=020617"/> <img src="https://img.shields.io/badge/ANALYZE-007BFF?style=for-the-badge&labelColor=020617"/> <img src="https://img.shields.io/badge/INNOVATE-FF00C8?style=for-the-badge&labelColor=020617"/> <img src="https://img.shields.io/badge/GROW-7B2CFF?style=for-the-badge&labelColor=020617"/>
 
-Turning Business Knowledge into Digital Skills.
+TURNING BUSINESS KNOWLEDGE INTO DIGITAL SKILLS
 
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/PROFILE-ACCESS_GRANTED-007BFF?style=for-the-badge&labelColor=020617"/></div>---
+<img src="https://img.shields.io/badge/ACCESS-GRANTED-FF00C8?style=for-the-badge&labelColor=020617"/></div>---
 
-"01 // IDENTITY_PROFILE"
+<h1 align="center">⚡ 01 // IDENTITY PROFILE ⚡</h1><div align="center"><img src="https://img.shields.io/badge/IDENTITY-00E5FF?style=for-the-badge&labelColor=020617"/>| PROFILE INFORMATION
+👤| SHUBHAM JHARIYA
+🎓| BBA Graduate
+📚| Pursuing MBA in Finance
+🏛️| Global College
+🎯| Financial Analysis
+💡| Turning Data Into Decisions
+🚀| Learning • Building • Growing
 
-NAME: SHUBHAM JHARIYA
-EDUCATION:
-  - BBA Graduate
-  - Pursuing MBA in Finance
-INSTITUTION: Global College
+</div><h1 align="center">💠 02 // SKILL MATRIX 💠</h1><div align="center"><img src="https://img.shields.io/badge/BUSINESS_MANAGEMENT-00E5FF?style=for-the-badge&logo=googleanalytics&logoColor=white&labelColor=020617"/><img src="https://img.shields.io/badge/FINANCIAL_MANAGEMENT-007BFF?style=for-the-badge&logo=bank&logoColor=white&labelColor=020617"/><img src="https://img.shields.io/badge/MICROSOFT_EXCEL-00C853?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=020617"/><img src="https://img.shields.io/badge/MICROSOFT_POWERPOINT-FF6D00?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white&labelColor=020617"/><img src="https://img.shields.io/badge/DATA_ANALYSIS-FF00C8?style=for-the-badge&logo=databricks&logoColor=white&labelColor=020617"/></div><h1 align="center">🚀 03 // CURRENTLY UPGRADING 🚀</h1><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=500&color=FF00C8&center=true&vCenter=true&width=650&height=55&lines=KNOWLEDGE+UPGRADE+IN+PROGRESS;BUILDING+ANALYTICAL+SKILLS;FUTURE+FINANCE+PROFESSIONAL"/><img src="https://img.shields.io/badge/01-ADVANCED_EXCEL-00E5FF?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/02-FINANCIAL_MODELLING-FF00C8?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/03-POWER_BI-007BFF?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/04-DATA_ANALYTICS-7B2CFF?style=for-the-badge&labelColor=020617"/></div><h1 align="center">🎯 04 // CAREER TARGETS 🎯</h1><div align="center">TARGET| CAREER DOMAIN
+💎 01| CORPORATE FINANCE
+💎 02| FINANCIAL PLANNING & ANALYSIS
+💎 03| INVESTMENT & BANKING
+💎 04| BUSINESS INTELLIGENCE
+💎 05| DATA-DRIVEN DECISION MAKING
 
-CORE_INTERESTS:
-  - Financial Analysis
-  - Corporate Finance
-  - Business Analytics
-  - Investment & Banking
+</div><h1 align="center">🧬 05 // PROJECT LAB 🧬</h1><div align="center">DIGITAL WORKSPACE // PROJECTS IN DEVELOPMENT
 
-MISSION: Turning Data Into Decisions
-STATUS: Learning | Building | Growing
+<img src="https://img.shields.io/badge/PROJECT_01-EXCEL_FINANCIAL_ANALYSIS-00E5FF?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/PROJECT_02-FINANCIAL_MODELLING-FF00C8?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/PROJECT_03-POWER_BI_DASHBOARDS-007BFF?style=for-the-badge&labelColor=020617"/><img src="https://img.shields.io/badge/PROJECT_04-DATA_ANALYTICS-7B2CFF?style=for-the-badge&labelColor=020617"/></div><h1 align="center">📊 06 // GITHUB ANALYTICS 📊</h1><div align="center"><img width="95%" src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&theme=tokyonight&bg_color=020617&title_color=00E5FF&icon_color=FF00C8&text_color=FFFFFF&border_color=007BFF"/><img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&theme=tokyonight&bg_color=020617&title_color=FF00C8&text_color=FFFFFF&border_color=007BFF"/><img width="95%" src="https://streak-stats.demolab.com?user=Shubhx2005&theme=tokyonight&background=020617&ring=00E5FF&fire=FF00C8&currStreakLabel=00E5FF&border=007BFF"/></div><h1 align="center">🌐 07 // ESTABLISH CONNECTION 🌐</h1><div align="center"><a href="https://github.com/Shubhx2005"><img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a><br/><br/>
 
-"02 // SKILL_MATRIX"
+<img src="https://komarev.com/ghpvc/?username=Shubhx2005&style=for-the-badge&color=FF00C8&label=PROFILE+VISITORS"/>⚡ LET'S CONNECT • COLLABORATE • INNOVATE ⚡
 
-DOMAIN| TECHNOLOGIES & SKILLS
-BUSINESS| Business Management
-FINANCE| Financial Management
-PRODUCTIVITY| Microsoft Excel
-PRESENTATION| Microsoft PowerPoint
-ANALYTICS| Data Analysis
+"END OF TRANSMISSION // KEEP LEARNING. KEEP BUILDING."
 
-"03 // CURRENTLY_UPGRADING"
-
-<img src="https://img.shields.io/badge/ADVANCED_EXCEL-00E5FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/FINANCIAL_MODELLING-007BFF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/POWER_BI-00E5FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/DATA_ANALYTICS-007BFF?style=for-the-badge&labelColor=020617"/>"04 // CAREER_TARGETS"
-
-- ◈ Corporate Finance
-- ◈ Financial Planning & Analysis
-- ◈ Investment & Banking
-- ◈ Business Intelligence
-- ◈ Data-Driven Decision Making
-
-"05 // PROJECT_LAB"
-
-«Building my digital portfolio one project at a time.»
-
-- ⚡ Excel-based Financial Analysis
-- ⚡ Financial Modelling Projects
-- ⚡ Power BI Dashboards
-- ⚡ Business & Data Analytics Projects
-
-"06 // GITHUB_ANALYTICS"
-
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&theme=tokyonight&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=007BFF&hide_border=false"/><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&theme=tokyonight&bg_color=020617&title_color=00E5FF&text_color=FFFFFF&border_color=007BFF"/><img width="90%" src="https://streak-stats.demolab.com?user=Shubhx2005&theme=tokyonight&background=020617&ring=00E5FF&fire=007BFF&currStreakLabel=00E5FF&border=007BFF"/></div>"07 // ESTABLISH_CONNECTION"
-
-<div align="center"><a href="https://github.com/Shubhx2005">
-<img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/>
-</a>Let's Connect • Collaborate • Create Something Great
-
-<img src="https://komarev.com/ghpvc/?username=Shubhx2005&style=for-the-badge&color=007BFF&label=PROFILE+VISITORS"/></div>---
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:003B70,100:020617&height=120&section=footer"/>"END OF TRANSMISSION // KEEP LEARNING. KEEP BUILDING."
-
-⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:003B70,75:7B2CFF,100:FF00C8&height=140&section=footer"/></div>
