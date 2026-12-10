@@ -47,4 +47,20 @@
 ### ⚡ LEARN • ANALYZE • INNOVATE • GROW
 
 *Turning Business Knowledge into Digital Skills.*
+## 📊 MY GITHUB DASHBOARD
 
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Shubhx2005&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 💼 MY PROJECTS
+
+- 📊 Financial Analysis Projects (Coming Soon)
+- 📈 Excel Dashboard Projects (Coming Soon)
+- 💡 Business Case Studies (Coming Soon)
