@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**shubhx2005/Shubhx2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Shubham Jhariya
 
-Here are some ideas to get you started:
+### 🎓 BBA Graduate | MBA Finance Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Business • Finance • Technology
+
+📍 India 🇮🇳
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 BBA Graduate
+- 📚 Pursuing MBA in Finance at Global College
+- 📊 Interested in Financial Analysis
+- 💻 Working with MS Excel and PowerPoint
+- 🚀 Building my professional digital skills
+
+## 🛠️ Skills
+
+- Microsoft Excel
+- Microsoft PowerPoint
+- Business Management
+- Financial Management
+
+## 📈 Currently Learning
+
+- Advanced Excel
+- Financial Modelling
+- Power BI
+- Data Analytics
+
+## 🎯 Career Interests
+
+- Corporate Finance
+- Investment & Banking
+- Financial Planning
+- Business Analytics
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Shubhx2005-black?style=for-the-badge&logo=github)](https://github.com/Shubhx2005)
+
+---
+
+### ⚡ LEARN • ANALYZE • INNOVATE • GROW
+
+*Turning Business Knowledge into Digital Skills.*
+
