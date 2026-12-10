@@ -1,113 +1,130 @@
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:001B38,100:00E5FF&height=260&section=header&text=SHUBHX2005&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECH&descSize=19&descAlignY=60&animation=fadeIn"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EAF6FF,50:C7E8FF,100:007BFF&height=260&section=header&text=SHUBHX2005&fontSize=65&fontColor=071426&fontAlignY=38&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECH&descSize=19&descAlignY=60&animation=fadeIn"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:001B38,100:00E5FF&height=260&section=header&text=SHUBHX2005&fontSize=65&fontColor=FFFFFF" width="100%" alt="Shubhx2005 Profile Banner"/>
-</picture><br/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=38&duration=1600&pause=600&color=00CFFF&center=true&vCenter=true&width=750&height=85&lines=HI+THERE!+%F0%9F%91%8B;WELCOME+TO+MY+DIGITAL+WORLD;SYSTEM+ONLINE...;LET'S+BUILD+THE+FUTURE!"/>⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
+<img src="banner.svg" width="100%" alt="Hello, welcome! Shubham Jhariya" />
 
-TURNING BUSINESS KNOWLEDGE INTO DIGITAL SKILLS
+## 🌐 Connect With Me
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/MODE-FINANCE%20%2B%20TECH-007BFF?style=for-the-badge&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/ACCESS-GRANTED-FFFFFF?style=for-the-badge&labelColor=05070D"/></div>---
+<div align="center">
 
-"01 // ABOUT ME"
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00E5FF?style=for-the-badge)](https://linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-E6EDF3?style=for-the-badge)](mailto:YOUR-EMAIL@example.com)
 
-<img align="right" width="140" src="https://img.shields.io/badge/PROFILE-SHUBHX2005-00E5FF?style=for-the-badge&labelColor=05070D"/>Hello! I'm Shubham Jhariya, a BBA graduate currently pursuing an MBA in Finance at Global College.
+</div>
 
-I'm interested in combining business knowledge, financial management and analytical skills to understand data and make better business decisions.
+<img src="avatar.svg" align="right" width="150" alt="Avatar" />
 
-My goal is to develop strong skills in financial analysis, financial modelling, business intelligence and data analytics.
+## 😊 About Me
 
-MY PROFESSIONAL MINDSET
+- 🎓 MBA Finance student at Global College
+- 📘 BBA (HM) graduate
+- 📊 Learning Excel and financial modelling
+- 💼 Open to internships in any field
+- 📫 How to reach me: YOUR-EMAIL@example.com
 
-- Learning new tools and technologies.
-- Exploring finance and business analytics.
-- Improving analytical and problem-solving skills.
-- Turning information into meaningful insights.
-- Building a strong professional portfolio.
+<br clear="right" />
 
----
+## 📊 GitHub Stats
 
-"02 // EDUCATION DATABASE"
+<div align="center">
 
-<div align="center">EDUCATION| STATUS
-🎓 Bachelor of Business Administration| GRADUATED
-📚 Master of Business Administration| PURSUING
-💼 Specialization| FINANCE
-🏛️ Institution| GLOBAL COLLEGE
+<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=highcontrast" width="48%" alt="Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&bg_color=000000&title_color=00E5FF&text_color=E6EDF3&icon_color=00E5FF" width="48%" alt="Stats" />
 
-</div>---
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&bg_color=000000&title_color=00E5FF&text_color=E6EDF3" width="40%" alt="Languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=react-dark" width="56%" alt="Activity" />
 
-"03 // CORE SKILL MATRIX"
+</div>
 
-BUSINESS & MANAGEMENT
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-<div align="center"><img src="https://img.shields.io/badge/BUSINESS_MANAGEMENT-00E5FF?style=for-the-badge&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/FINANCIAL_MANAGEMENT-007BFF?style=for-the-badge&labelColor=05070D"/></div>DIGITAL PRODUCTIVITY
+## 🖥️ System Status
 
-<div align="center"><img src="https://img.shields.io/badge/MICROSOFT_EXCEL-00C853?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/MICROSOFT_POWERPOINT-FF6D00?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white&labelColor=05070D"/></div>ANALYTICAL INTERESTS
+```text
+> PROFILE ........ ONLINE
+> MODE ........... LEARNING
+> COURSE ......... MBA FINANCE
+> INTERNSHIP ..... OPEN TO ANY FIELD
+```
 
-<div align="center"><img src="https://img.shields.io/badge/FINANCIAL_ANALYSIS-00E5FF?style=for-the-badge&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/BUSINESS_ANALYSIS-FF00C8?style=for-the-badge&labelColor=05070D"/>
-<img src="https://img.shields.io/badge/DATA_ANALYSIS-7B2CFF?style=for-the-badge&labelColor=05070D"/></div>---
+## 👋 My Story
 
-"04 // LEARNING & DEVELOPMENT"
+Hi, I'm **Shubham Jhariya**. After completing my BBA (HM), I am now pursuing an **MBA in Finance** at **Global College**. I will share my finance learning and projects on this profile.
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=23&duration=1800&pause=600&color=00E5FF&center=true&vCenter=true&width=700&height=55&lines=KNOWLEDGE+UPGRADE+IN+PROGRESS;BUILDING+ANALYTICAL+SKILLS;FUTURE+FINANCE+PROFESSIONAL"/></div>LEARNING TRACK| FOCUS
-⚡ Advanced Excel| Advanced spreadsheet skills
-⚡ Financial Modelling| Financial model development
-⚡ Power BI| Data visualization and dashboards
-⚡ Data Analytics| Data analysis and insights
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-<div align="center"><img src="https://img.shields.io/badge/LEARNING-ALWAYS_ON-00E5FF?style=for-the-badge&labelColor=05070D"/></div>---
+> 💼 **Open to Internships:** I am ready to intern in any field.
 
-"05 // CAREER OBJECTIVES"
+## ⚡ About Me
 
-ID| CAREER DIRECTION
-01| CORPORATE FINANCE
-02| FINANCIAL PLANNING & ANALYSIS
-03| INVESTMENT & BANKING
-04| BUSINESS INTELLIGENCE
-05| FINANCIAL ANALYTICS
-06| DATA-DRIVEN DECISION MAKING
+```yaml
+Name       : Shubham Jhariya
+Education  : MBA (Finance), Global College - Pursuing
+Graduation : BBA (HM) - Completed
+Focus      : Finance
+```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-"06 // PROJECT DEVELOPMENT LAB"
+## 🔋 Skills I'm Building
 
-<details>
-<summary><b>⚡ PROJECT 01 — FINANCIAL ANALYSIS</b></summary>Exploring Excel-based financial analysis and business performance insights.
+<div align="center">
 
-</details><details>
-<summary><b>⚡ PROJECT 02 — FINANCIAL MODELLING</b></summary>Learning financial modelling concepts and structured financial calculations.
+![Financial Analysis](https://img.shields.io/badge/Financial_Analysis-00E5FF?style=for-the-badge)
+![Accounting](https://img.shields.io/badge/Accounting-E6EDF3?style=for-the-badge)
+![Excel](https://img.shields.io/badge/MS_Excel-000000?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-00E5FF?style=for-the-badge)
+![Management](https://img.shields.io/badge/Management-E6EDF3?style=for-the-badge)
 
-</details><details>
-<summary><b>⚡ PROJECT 03 — POWER BI DASHBOARDS</b></summary>Developing data visualization and interactive dashboard skills.
+</div>
 
-</details><details>
-<summary><b>⚡ PROJECT 04 — DATA ANALYTICS</b></summary>Exploring data analysis techniques to support business decisions.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-</details>---
+## 📚 Finance Areas I'm Exploring
 
-"07 // GITHUB ANALYTICS DASHBOARD"
+| Area | What it covers |
+|:---|:---|
+| 💰 Corporate Finance | Capital budgeting, funding decisions |
+| 📈 Investment Analysis | Shares, bonds, mutual funds |
+| 🧾 Financial Accounting | Balance sheet, P&L, cash flow |
+| ⚖️ Risk Management | Identifying and controlling risk |
+| 🏦 Banking & Markets | Banking system, stock market |
 
-<div align="center"><img width="95%" src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&theme=transparent&title_color=00BFFF&icon_color=007BFF&text_color=7B8DAA&border_color=00BFFF&rank_icon=github"/><br/><img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&theme=transparent&title_color=00BFFF&text_color=7B8DAA&border_color=00BFFF"/><br/><img width="95%" src="https://streak-stats.demolab.com?user=Shubhx2005&theme=transparent&ring=00BFFF&fire=007BFF&currStreakLabel=00BFFF&sideLabels=7B8DAA&border=00BFFF"/></div>---
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-"08 // CONNECT WITH ME"
+## 💡 Strengths I'm Working On
 
-<div align="center"><a href="https://github.com/Shubhx2005">
-<img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=05070D"/>
-</a><br/><br/>
+- 🗣️ Communication
+- 🤝 Teamwork
+- 🧠 Analytical thinking
+- ⏱️ Time management
 
-<img src="https://komarev.com/ghpvc/?username=Shubhx2005&style=for-the-badge&color=007BFF&label=PROFILE+VISITORS"/>LET'S CONNECT • COLLABORATE • INNOVATE
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-THANK YOU FOR VISITING MY DIGITAL SPACE!
+## 🛠️ Projects I Plan to Build
 
-</div>---
+- 📊 Company ratio analysis in Excel
+- 💵 Personal budget tracker
+- 📉 Stock comparison dashboard in Power BI
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:001B38,100:00E5FF&height=150&section=footer"/>"END OF TRANSMISSION // KEEP LEARNING. KEEP BUILDING."
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
 
-⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
+## 🚀 My Roadmap
+
+| Stage | Focus | Status |
+|:---:|:---|:---:|
+| 🎓 | BBA (HM) | ✅ Completed |
+| 💹 | MBA Finance, Global College | ⚡ In progress |
+| 📊 | Excel + Financial Modelling | 🔜 Next |
+| 💼 | Internship (Any Field) | 🎯 Goal |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:E6EDF3&height=3" width="100%" alt="" />
+
+## 🎯 Current Goals
+
+- ⚡ Build a strong foundation in MBA Finance
+- 📊 Learn Excel and financial modelling
+- 💼 Get an internship opportunity in any field
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00796B,100:8E24AA&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
