@@ -1,104 +1,70 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=SHUBHAM%20JHARIYA&fontSize=48&color=0:001A40,50:0066FF,100:00F5FF&stroke=00F5FF&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=FINANCE%20%7C%20DATA%20%7C%20TECHNOLOGY&descSize=16&descAlignY=70" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&duration=2000&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=SYSTEM+INITIALIZED...;WELCOME+TO+MY+DIGITAL+WORLD;MBA+FINANCE+%7C+BBA+GRADUATE;ASPIRING+FINANCIAL+ANALYST;DATA+%7C+INSIGHTS+%7C+INNOVATION" /><br/>"[ SYSTEM STATUS: ONLINE ]"   " [ MODE: ULTRA NEON ]"
-
-⚡ LEARN • ANALYZE • INNOVATE • GROW
-
-""GitHub" (https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/Shubhx2005)
-""Profile" (https://img.shields.io/badge/DIGITAL_PROFILE-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://github.com/Shubhx2005)
-
-</div>---
-
-◈ 01 — IDENTITY / ABOUT ME
-
-╔══════════════════════════════════════╗
-║          DIGITAL IDENTITY            ║
-╠══════════════════════════════════════╣
-║ NAME       : SHUBHAM JHARIYA         ║
-║ EDUCATION  : BBA GRADUATE            ║
-║ CURRENT    : MBA FINANCE STUDENT     ║
-║ COLLEGE    : GLOBAL COLLEGE          ║
-║ DOMAIN     : FINANCE & ANALYTICS     ║
-║ OBJECTIVE  : FINANCIAL ANALYST       ║
-╚══════════════════════════════════════╝
-
-I am a BBA graduate currently pursuing an MBA in Finance at Global College.
-
-I am passionate about Financial Analysis, Business Intelligence and Data Analytics. I enjoy exploring digital tools and transforming business knowledge into meaningful insights.
-
-My Mission: To combine Finance, Technology and Analytical Thinking to support smarter business decisions.
-
----
-
-◈ 02 — TECHNICAL SKILL MATRIX
-
-<div align="center">💻 DIGITAL TOOLS
-
-<img src="https://skillicons.dev/icons?i=github&theme=dark" />"Excel" (https://img.shields.io/badge/MICROSOFT_EXCEL-00D084?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-"PowerPoint" (https://img.shields.io/badge/POWERPOINT-FF7043?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-"Power BI" (https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-📊 BUSINESS & FINANCE
-
-"Financial Management" (https://img.shields.io/badge/FINANCIAL_MANAGEMENT-0066FF?style=for-the-badge)
-"Business Management" (https://img.shields.io/badge/BUSINESS_MANAGEMENT-00BFFF?style=for-the-badge)
-"Financial Analysis" (https://img.shields.io/badge/FINANCIAL_ANALYSIS-00F5FF?style=for-the-badge)
-
-</div>---
-
-◈ 03 — LEARNING PROTOCOL
-
-TECHNOLOGY| STATUS
-Advanced Excel| Learning
-Financial Modelling| Learning
-Power BI| Learning
-Data Analytics| Learning
-Corporate Finance| Learning
-
----
-
-◈ 04 — CAREER TARGETS
-
-[01] CORPORATE FINANCE
-     └── Financial Analysis
-
-[02] INVESTMENT & BANKING
-     └── Investment Knowledge
-
-[03] FINANCIAL PLANNING
-     └── Strategic Decisions
-
-[04] BUSINESS ANALYTICS
-     └── Data-Driven Insights
-
----
-
-◈ 05 — PROJECT DEVELOPMENT ZONE
-
-UPCOMING DIGITAL PROJECTS
-
-- ⚡ Excel-Based Financial Dashboard
-- 📊 Business Performance Analysis
-- 💹 Financial Modelling Projects
-- 📈 Power BI Interactive Dashboard
-- 💻 Data Analytics Portfolio
-
----
-
-◈ 06 — GITHUB COMMAND CENTER
-
-<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&hide_border=true&bg_color=050B18&title_color=00F5FF&icon_color=0088FF&text_color=FFFFFF" /><img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Shubhx2005&hide_border=true&background=050B18&ring=00F5FF&fire=0088FF&currStreakLabel=00F5FF&sideLabels=00F5FF" /><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&hide_border=true&bg_color=050B18&title_color=00F5FF&text_color=FFFFFF" /></div>---
-
-◈ 07 — CONNECT / NETWORK
-
-<div align="center">""GitHub" (https://img.shields.io/badge/CONNECT_ON_GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/Shubhx2005)
-
-GITHUB: Shubhx2005
-
-</div>---
-
-<div align="center">⚡ SYSTEM MESSAGE
-
-"THINK DIFFERENTLY. ANALYZE DEEPLY. BUILD SMARTER."
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:003B70,100:00E5FF&height=220&section=header&text=SHUBHX2005&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20DATA%20ANALYTICS%20%7C%20TECH&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=35&duration=1800&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=75&lines=HI+THERE!+%F0%9F%91%8B;WELCOME+TO+MY+DIGITAL+ZONE;SYSTEM+ONLINE...;LET'S+BUILD+THE+FUTURE!" />⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
 
 Turning Business Knowledge into Digital Skills.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:001A40&height=120&seûction=footer" width="100%"/></div>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/PROFILE-ACCESS_GRANTED-007BFF?style=for-the-badge&labelColor=020617"/></div>---
+
+"01 // IDENTITY_PROFILE"
+
+NAME: SHUBHAM JHARIYA
+EDUCATION:
+  - BBA Graduate
+  - Pursuing MBA in Finance
+INSTITUTION: Global College
+
+CORE_INTERESTS:
+  - Financial Analysis
+  - Corporate Finance
+  - Business Analytics
+  - Investment & Banking
+
+MISSION: Turning Data Into Decisions
+STATUS: Learning | Building | Growing
+
+"02 // SKILL_MATRIX"
+
+DOMAIN| TECHNOLOGIES & SKILLS
+BUSINESS| Business Management
+FINANCE| Financial Management
+PRODUCTIVITY| Microsoft Excel
+PRESENTATION| Microsoft PowerPoint
+ANALYTICS| Data Analysis
+
+"03 // CURRENTLY_UPGRADING"
+
+<img src="https://img.shields.io/badge/ADVANCED_EXCEL-00E5FF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/FINANCIAL_MODELLING-007BFF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/POWER_BI-00E5FF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/DATA_ANALYTICS-007BFF?style=for-the-badge&labelColor=020617"/>"04 // CAREER_TARGETS"
+
+- ◈ Corporate Finance
+- ◈ Financial Planning & Analysis
+- ◈ Investment & Banking
+- ◈ Business Intelligence
+- ◈ Data-Driven Decision Making
+
+"05 // PROJECT_LAB"
+
+«Building my digital portfolio one project at a time.»
+
+- ⚡ Excel-based Financial Analysis
+- ⚡ Financial Modelling Projects
+- ⚡ Power BI Dashboards
+- ⚡ Business & Data Analytics Projects
+
+"06 // GITHUB_ANALYTICS"
+
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Shubhx2005&show_icons=true&theme=tokyonight&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=007BFF&hide_border=false"/><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhx2005&layout=compact&theme=tokyonight&bg_color=020617&title_color=00E5FF&text_color=FFFFFF&border_color=007BFF"/><img width="90%" src="https://streak-stats.demolab.com?user=Shubhx2005&theme=tokyonight&background=020617&ring=00E5FF&fire=007BFF&currStreakLabel=00E5FF&border=007BFF"/></div>"07 // ESTABLISH_CONNECTION"
+
+<div align="center"><a href="https://github.com/Shubhx2005">
+<img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/>
+</a>Let's Connect • Collaborate • Create Something Great
+
+<img src="https://komarev.com/ghpvc/?username=Shubhx2005&style=for-the-badge&color=007BFF&label=PROFILE+VISITORS"/></div>---
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:003B70,100:020617&height=120&section=footer"/>"END OF TRANSMISSION // KEEP LEARNING. KEEP BUILDING."
+
+⚡ LEARN • ANALYZE • INNOVATE • GROW ⚡
+
+</div>
