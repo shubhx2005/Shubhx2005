@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&pause=800&color=00E5FF&center=true&vCenter=true&width=600&height=70&lines=HELLO%2C+WELCOME!;I+AM+SHUBHAM+JHARIYA" width="100%" alt="Hello, welcome!">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&pause=800&color=00E5FF&center=true&vCenter=true&width=600&height=70&lines=HELLO!;WELCOME+TO+MY+PROFILE" width="100%" alt="Hello, welcome!">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=E6F7FF&height=220&text=SHUBHAM%20JHARIYA&fontSize=60&fontColor=0066CC&desc=MBA%20FINANCE%20%7C%20BBA%20(HM)&descSize=22&descAlignY=72">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=220&text=SHUBHAM%20JHARIYA&fontSize=60&fontColor=00E5FF&animation=twinkling&desc=MBA%20FINANCE%20%7C%20BBA%20(HM)&descSize=22&descAlignY=72" width="100%" alt="Shubham Jhariya">
